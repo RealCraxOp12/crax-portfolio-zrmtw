@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CRAX OP | Elite Hacker Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Matrix Rain Canvas -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Scanline Overlay -->
+    <div class="scanline-overlay"></div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">🔒</span>
+                <span class="badge-text">Elite Cybersecurity Professional</span>
+            </div>
+            <h1 class="glitch-text" data-text="CRAX OP">
+                <span class="letter">C</span><span class="letter">R</span><span class="letter">A</span><span class="letter">X</span>
+                <span class="space"> </span>
+                <span class="letter">O</span><span class="letter">P</span>
+            </h1>
+            <div class="hero-subtitle">
+                <p>We don't use tools. We create them. The rest are just users.</p>
+            </div>
+            <div class="typewriter-container">
+                <span class="typewriter-prefix">&gt; </span>
+                <span id="typewriter"></span>
+                <span class="cursor">█</span>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="hero-stat-item">
+                    <div class="hero-stat-number">5+</div>
+                    <div class="hero-stat-label">Years Experience</div>
+                </div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-number">2x</div>
+                    <div class="hero-stat-label">Champion</div>
+                </div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-number">50+</div>
+                    <div class="hero-stat-label">Countries</div>
+                </div>
+                <div class="hero-stat-item">
+                    <div class="hero-stat-number">∞</div>
+                    <div class="hero-stat-label">Tools Created</div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <button class="terminal-btn primary-btn" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+                    <span class="btn-icon">⚡</span>
+                    <span>View Services</span>
+                </button>
+                <button class="terminal-btn secondary-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                    <span class="btn-icon">📧</span>
+                    <span>Get In Touch</span>
+                </button>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="scroll-arrow">↓</div>
+                <span>Scroll to explore</span>
+            </div>
+        </div>
+        <div id="globe-container"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-dark">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">👤</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; IDENTITY_</h2>
+        <p class="section-description">Elite operator. Global reach. Unmatched expertise.</p>
+        <div class="about-container">
+            <div class="avatar-3d">
+                <div class="hacker-mask" id="avatar-3d-model"></div>
+            </div>
+            <div class="bio-terminal">
+                <div class="terminal-line">&gt; NAME: CRAX OP</div>
+                <div class="terminal-line">&gt; EXPERIENCE: 5+ YEARS</div>
+                <div class="terminal-line">&gt; SPECIALTY: Offensive Security, Network Pentesting, CVE Research</div>
+                <div class="terminal-line">&gt; STATUS: Active | Worldwide</div>
+                <div class="terminal-line">&gt; TEAM: Global. Silent. Deadly.</div>
+                <div class="terminal-line">&gt; TOOLS: We create them. Others use them.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">🏆</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; ACHIEVEMENTS_</h2>
+        <p class="section-description">Proven track record. Championship titles. Global recognition.</p>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" data-target="5">0</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="2">0</div>
+                <div class="stat-label">XOX Hacker Champion<br>(Back to Back)</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="1">0</div>
+                <div class="stat-label">1st Bunny International<br>Hackathon 2025</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-label">Countries Networked</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Tools Created<br>(not used — created)</div>
+            </div>
+        </div>
+        <div class="trophy-shelf">
+            <div class="trophy">🏆 XOX Hacker Champion — 2 Consecutive Years</div>
+            <div class="trophy">🐇 Bunny International Hackathon Winner — 2025</div>
+            <div class="trophy">🔐 Promoted: Security Analysis Department</div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-dark">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">⚡</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; EXPERTISE_</h2>
+        <p class="section-description">Mastered disciplines. Advanced techniques. Cutting-edge knowledge.</p>
+        <div class="hex-grid">
+            <div class="hex-skill"><span>Network<br>Pentesting</span></div>
+            <div class="hex-skill"><span>Exploit<br>Development</span></div>
+            <div class="hex-skill"><span>Reverse<br>Engineering</span></div>
+            <div class="hex-skill"><span>CTF<br>Champion</span></div>
+            <div class="hex-skill"><span>OSINT</span></div>
+            <div class="hex-skill"><span>Malware<br>Analysis</span></div>
+            <div class="hex-skill"><span>Social<br>Engineering</span></div>
+            <div class="hex-skill"><span>Custom<br>Tools</span></div>
+            <div class="hex-skill"><span>Team<br>Leadership</span></div>
+            <div class="hex-skill"><span>Security<br>Training</span></div>
+        </div>
+    </section>
+
+    <!-- Global Network Section -->
+    <section id="network" class="section section-dark">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">🌐</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; GLOBAL_NETWORK_</h2>
+        <p class="section-description">Connected across continents. Operating in the shadows. Always online.</p>
+        <div id="globe-3d"></div>
+        <p class="network-tagline">Our network doesn't sleep. Neither do we.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">💼</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; SERVICES_</h2>
+        <p class="section-description">Professional solutions. Enterprise-grade security. Expert consultation.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-header">&gt; Penetration Testing</div>
+            </div>
+            <div class="service-card">
+                <div class="service-header">&gt; Vulnerability Assessment</div>
+            </div>
+            <div class="service-card">
+                <div class="service-header">&gt; Security Consulting</div>
+            </div>
+            <div class="service-card">
+                <div class="service-header">&gt; Professional Training</div>
+            </div>
+            <div class="service-card">
+                <div class="service-header">&gt; CTF Coaching</div>
+            </div>
+            <div class="service-card">
+                <div class="service-header">&gt; Custom Tool Development</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section section-dark">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">📅</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; JOURNEY_</h2>
+        <p class="section-description">Years of dedication. Continuous evolution. Milestone achievements.</p>
+        <div class="timeline">
+            <svg class="timeline-line" width="4" height="100%">
+                <line x1="2" y1="0" x2="2" y2="100%" stroke="#6c63ff" stroke-width="2" stroke-dasharray="1000" stroke-dashoffset="1000"/>
+            </svg>
+            <div class="timeline-item">
+                <div class="timeline-year">2019</div>
+                <div class="timeline-desc">Started hacking journey</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2020+</div>
+                <div class="timeline-desc">First major pentesting engagements</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2023</div>
+                <div class="timeline-desc">XOX Hacker Champion (Year 1)</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2024</div>
+                <div class="timeline-desc">XOX Hacker Champion (Year 2 — Back to Back)</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2025</div>
+                <div class="timeline-desc">Bunny International Hackathon Winner</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">2025</div>
+                <div class="timeline-desc">Promoted to Security Analysis</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">Present</div>
+                <div class="timeline-desc">Worldwide team. Tool creators. The blueprint.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaching Section -->
+    <section id="teaching" class="section">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">🎓</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; TRAINING_THE_NEXT_GENERATION_</h2>
+        <p class="section-description">Knowledge transfer. Skill development. Creating future experts.</p>
+        <div class="teaching-quote glitch-text" data-text="I don't teach theory. I teach survival.">
+            I don't teach theory. I teach survival.
+        </div>
+        <div class="courses-grid">
+            <div class="course-card">Beginner Pentesting</div>
+            <div class="course-card">CTF Bootcamp</div>
+            <div class="course-card">Advanced Exploit Dev</div>
+            <div class="course-card">Network Security Mastery</div>
+        </div>
+    </section>
+
+    <!-- Contact Terminal Section -->
+    <section id="contact" class="section section-dark">
+        <div class="section-divider">
+            <div class="divider-line"></div>
+            <div class="divider-icon">📡</div>
+            <div class="divider-line"></div>
+        </div>
+        <h2 class="section-title">&gt; CONTACT_TERMINAL_</h2>
+        <p class="section-description">Secure communication. Direct access. Professional inquiries.</p>
+        <div class="terminal-container">
+            <div class="terminal-header">
+                <span class="terminal-title">root@craxop:~$</span>
+            </div>
+            <div class="terminal-body" id="terminal-output">
+                <div class="terminal-output-line">Welcome to CRAX OP Terminal v2.0</div>
+                <div class="terminal-output-line">Type 'help' for available commands</div>
+                <div class="terminal-output-line">&nbsp;</div>
+            </div>
+            <div class="terminal-input-line">
+                <span class="terminal-prompt">root@craxop:~$ </span>
+                <input type="text" id="terminal-input" class="terminal-input">
+            </div>
+        </div>
+        <div class="social-links">
+            <a href="#" class="social-link">[GitHub]</a>
+            <a href="#" class="social-link">[Twitter/X]</a>
+            <a href="#" class="social-link">[Telegram]</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&gt; CRAX OP © 2025 — "We built the tools. You just ran them."</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="fix-mobile.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
